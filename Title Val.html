@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine's Day Surprise</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #ffe6e6;
+      color: #ff4d4d;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      padding: 20px;
+      margin-top: 10%;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      color: white;
+      background-color: #ff4d4d;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e14c99;
+    }
+    #gif-container {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>So... February 14 is almost here...</h1>
+    <h2>I was wondering if you would be my Valentine?</h2>
+    <button onclick="showNextPage(true)">Yes!</button>
+    <button onclick="showNextPage(false)">No you're an egg!</button>
+    <div id="gif-container"></div> <!-- Container to hold the gif -->
+  </div>
+
+  <script>
+    function showNextPage(isYes) {
+      if (isYes) {
+        // Redirect to the main Valentine's Day page
+        window.location.href = "Valentines.html";
+      } else {
+        // Display Yoshi gif when "No" is clicked
+        document.getElementById('gif-container').innerHTML = '<img src="https://64.media.tumblr.com/82d60534fbe5621419b7a6b75c7afb3a/tumblr_pg79foPfy21xq97yeo1_540.gif" alt="Yoshi">';
+      }
+    }
+  </script>
+</body>
+</html>
